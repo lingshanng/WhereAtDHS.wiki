@@ -1,29 +1,50 @@
 Quick Access Codes
 
 ### Capella
-(kubernetes-settings) `./scripts/update_dev_container_to_latest Capella`
 
-`./bin/kubernetes/migrate`
-
-`sudo yarn generate:private-api`
-
+```
+./bin/kubernetes/migrate
+```
+```
+sudo yarn generate:private-api
+```
 
 ### WebApp
-(kubernetes-settings) `./scripts/update_dev_container_to_latest WebApp`
-
-`./scripts/dev-build-image.sh`
-
-`./scripts/dev-restart.sh`
-
-(marina-bay) `yarn gql:schema && yarn gql`
-
-(sentosa) `yarn update-graphql-type`
+```
+./scripts/dev-build-image.sh
+```
+```
+./scripts/dev-restart.sh
+```
+(marina-bay)
+```
+yarn gql:schema && yarn gql
+```
+(sentosa)
+```
+yarn update-graphql-type
+```
+### kubernetes-settings
+```
+./scripts/update_dev_container_to_latest Capella 
+```
+```
+./scripts/update_dev_container_to_latest WebApp
+```
 
 ### Others
-(Capella) `./bin/kubernetes/rebuild`
+```
+./bin/kubernetes/rebuild
+```
+```
+./bin/kubernetes/reset
+```
+```
+yarn install
+```
+Check pod status
+```
+kubectl get po -A
+```
 
-(Capella) `./bin/kubernetes/reset`
-
-`yarn install`
-
-Check pod status ⇒ `kubectl get po -A`
+Install [Cliboardy chrome extension](https://chrome.google.com/webstore/detail/clipboardy/gkafpbdjggkmmngaamlghmigadfaalhc) to quickly copy code:
