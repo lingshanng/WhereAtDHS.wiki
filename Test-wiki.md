@@ -16,8 +16,9 @@ Quick Access Codes
 `./scripts/dev-restart.sh`
 
 (marina-bay) `yarn gql:schema && yarn gql`
+
 (sentosa) `yarn update-graphql-type`
-``````
+
 ### Others
 (Capella) `./bin/kubernetes/rebuild`
 
